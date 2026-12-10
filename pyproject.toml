@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-integrity-monitor"
+version = "1.0.0"
+description = "Detect unauthorised file changes, rate their risk and map them to MITRE ATT&CK."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+fim = "fim.cli:main"
+
+[tool.setuptools]
+packages = ["fim"]
